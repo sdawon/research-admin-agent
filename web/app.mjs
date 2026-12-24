@@ -1,14 +1,15 @@
 import {applicability,pinGuideline} from './core.mjs';
+import {setupLibrary} from './library.mjs';
 const $ = s => document.querySelector(s);
 const esc = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link = url => /^https?:\/\//i.test(url || '') ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">원문 ↗</a>` : '원문 URL 확인 필요';
 const empty = text => `<p class="notice">${esc(text)}</p>`;
 const key = 'research-admin-agent.v1';
-let db, law, publicGuidelines, publicComparisons, selected = '';
+let db, law, publicGuidelines, publicComparisons, libraryGuidelines, selected = '';
 let canSave = true;
 function message(text){$('#message').textContent=text;}
 function save(){if(!canSave) throw new Error('저장된 데이터 읽기 오류로 덮어쓰기를 중지했습니다.'); localStorage.setItem(key,JSON.stringify(db));}
-const guidelines = () => [{id:law.metadata.id,title:law.metadata.title,version:`법률 제${law.metadata.promulgation_no}호`,issuer:'국가',effective_from:law.metadata.effective_from,source_url:law.metadata.source_url,scope:{},review_status:'verified',notes:'법률만 수록. 과거 판본 및 경과조치 별도 확인.'},...publicGuidelines,...db.guidelines];
+const guidelines = () => [{id:law.metadata.id,title:law.metadata.title,version:`법률 제${law.metadata.promulgation_no}호`,issuer:'국가',effective_from:law.metadata.effective_from,source_url:law.metadata.source_url,scope:{},review_status:'verified',notes:'한국의 국가연구개발사업 관련 기본 법률. 적용 범위와 경과조치는 과제별로 확인합니다.'},...libraryGuidelines,...publicGuidelines,...db.guidelines];
 const project = () => db.projects.find(p=>p.id===selected);
 function renderLaw(){
   const q=$('#search').value.trim();
@@ -43,7 +44,24 @@ function renderComparisons(){
 function run(action){try{action();}catch(e){message(`처리하지 못했습니다: ${e.message}`);}}
 async function main(){
   const fetchJson=async url=>{const r=await fetch(url); if(!r.ok)throw new Error(`${url} 로드 실패`); return r.json();};
-  [law,publicGuidelines,publicComparisons]=await Promise.all(['data/law.json','data/guidelines.json','data/comparisons.json'].map(fetchJson));
+  const libraryPromise = fetchJson('data/guideline-library.json');
+  let library;
+  [law,publicGuidelines,publicComparisons,library]=await Promise.all([
+    ...['data/law.json','data/guidelines.json','data/comparisons.json'].map(fetchJson), libraryPromise,
+  ]);
+  libraryGuidelines = library.documents.filter(doc => !publicGuidelines.some(g => g.id === doc.id)).map(doc => ({
+    ...doc,
+    scope: {
+      ministry: doc.ministry ? [doc.ministry] : [],
+      institution: doc.group === '수행기관 기준' ? [doc.issuer] : [],
+    },
+  }));
+  setupLibrary(library, fetchJson, esc, link);
+  const ministryOptions = document.createElement('datalist');
+  ministryOptions.id = 'project-ministries';
+  for (const name of library.ministries.ministries) ministryOptions.append(new Option(name));
+  $('#project-form').append(ministryOptions);
+  $('#project-form').elements.ministry.setAttribute('list', ministryOptions.id);
   db={projects:[],guidelines:[],comparisons:[]};
   try{const stored=localStorage.getItem(key); if(stored){const parsed=JSON.parse(stored); if(!['projects','guidelines','comparisons'].every(k=>Array.isArray(parsed[k])))throw new Error('저장 형식 오류'); db=parsed;}}
   catch(e){canSave=false; message('기존 저장 데이터를 읽지 못했습니다. 덮어쓰기를 중지했습니다. 브라우저 저장소를 확인하세요.');}

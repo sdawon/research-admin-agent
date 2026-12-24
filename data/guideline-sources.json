@@ -1,0 +1,261 @@
+[
+  {
+    "key": "rnd-costs",
+    "title": "국가연구개발사업 연구개발비 사용 기준",
+    "issuer": "과학기술정보통신부",
+    "group": "공통 법령·기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000278740",
+    "notes": "혁신법 제13조제4항에 따른 고시. 사업별 적용 범위와 경과조치를 확인합니다."
+  },
+  {
+    "key": "industry",
+    "title": "산업기술혁신사업 공통 운영요령",
+    "issuer": "산업통상부",
+    "ministry": "산업통상부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000289218",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000289218",
+    "notes": "산업기술혁신사업의 범위와 사업별 공고를 확인합니다."
+  },
+  {
+    "key": "environment",
+    "title": "환경기술개발사업 운영규정",
+    "issuer": "기후에너지환경부",
+    "ministry": "기후에너지환경부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000273764",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000273764",
+    "notes": "환경기술개발사업의 범위를 확인합니다. 제31조는 공통 연구개발비 사용 기준을 참조합니다."
+  },
+  {
+    "key": "defense-act",
+    "title": "국방과학기술혁신 촉진법",
+    "issuer": "국가",
+    "ministry": "국방부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283941&efYd=20260911",
+    "body_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283941&efYd=20260911&ancYnChk=0&chrClsCd=010202",
+    "notes": "국방연구개발사업 유형과 계약·협약의 근거를 확인합니다."
+  },
+  {
+    "key": "defense-management",
+    "title": "방위사업관리규정",
+    "issuer": "방위사업청",
+    "ministry": "국방부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000289536",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000289536",
+    "notes": "제2조 적용 범위와 사업별 계약·협약 조건을 확인합니다."
+  },
+  {
+    "key": "defense-funding",
+    "title": "국방연구개발사업 출연금의 지급·사용 및 관리에 관한 고시",
+    "issuer": "방위사업청",
+    "ministry": "국방부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000206396",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000206396",
+    "notes": "제2조 적용 대상과 과제의 협약 조건을 확인합니다."
+  },
+  {
+    "key": "snu-rnd",
+    "title": "서울대학교 연구비 관리 지침",
+    "issuer": "서울대학교",
+    "group": "수행기관 기준",
+    "source_url": "https://www.law.go.kr/LSW/schlPubRulInfoP.do?schlPubRulSeq=2200000143779",
+    "body_url": "https://www.law.go.kr/LSW/schlPubRulInfoR.do?schlPubRulSeq=2200000143779",
+    "notes": "제2조 적용 범위와 지원기관의 별도 기준을 확인합니다."
+  },
+  {
+    "key": "snu-private",
+    "title": "서울대학교 민간연구비 관리 지침",
+    "issuer": "서울대학교",
+    "group": "수행기관 기준",
+    "source_url": "https://rio.snu.ac.kr/board/archive?bbsidx=7302&md=v",
+    "attachment_url": "https://rio.snu.ac.kr/board/archive?bbsidx=7302&fileidx=6700&md=down",
+    "effective_from": "2024-11-01",
+    "notes": "민간재원과 지원기관 별도 기준 등 제2조 적용 범위를 확인합니다."
+  },
+  {
+    "key": "snu-costs",
+    "title": "서울대학교 산학협력연구 연구비 산정기준",
+    "issuer": "서울대학교",
+    "group": "수행기관 기준",
+    "source_url": "https://rimse.snu.ac.kr/community/data?bbsidx=7029&md=v",
+    "attachment_url": "https://rimse.snu.ac.kr/community/data?bbsidx=7029&fileidx=6679&md=down",
+    "effective_from": "2026-07-07",
+    "floating_annex": {"heading_prefix": "[별표 2]", "first_row": "항 목 | 부적정 집행"},
+    "notes": "서울대 연구비 관리 지침의 관련 조항과 함께 집행·증빙 기준을 확인합니다."
+  },
+  {
+    "key": "science-rnd",
+    "title": "과학기술정보통신부 과학기술분야 연구개발사업처리규정",
+    "issuer": "과학기술정보통신부",
+    "ministry": "과학기술정보통신부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000285280",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "science-ict",
+    "title": "정보통신·방송 연구개발 관리규정",
+    "issuer": "과학기술정보통신부",
+    "ministry": "과학기술정보통신부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000258836",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "culture-rnd",
+    "title": "문화체육관광 연구개발사업관리규정",
+    "issuer": "문화체육관광부",
+    "ministry": "문화체육관광부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000246084",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000246084",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "agriculture-rnd",
+    "title": "농림축산식품 연구개발사업 운영규정",
+    "issuer": "농림축산식품부",
+    "ministry": "농림축산식품부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000276618",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000276618",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "health-rnd",
+    "title": "보건의료기술 연구개발사업 운영·관리규정",
+    "issuer": "보건복지부",
+    "ministry": "보건복지부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000233560",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000233560",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "transport-rnd",
+    "title": "국토교통부소관 연구개발사업 운영규정",
+    "issuer": "국토교통부",
+    "ministry": "국토교통부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000282288",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "oceans-rnd",
+    "title": "해양수산 연구개발사업 운영규정",
+    "issuer": "해양수산부",
+    "ministry": "해양수산부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000265052",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000265052",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "sme-rnd",
+    "title": "중소기업기술개발 지원사업 운영요령",
+    "issuer": "중소벤처기업부",
+    "ministry": "중소벤처기업부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000273462",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000273462",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "interior-rnd",
+    "title": "행정안전부 소관 재난안전분야 연구개발사업 처리규정",
+    "issuer": "행정안전부",
+    "ministry": "행정안전부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000269368",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "labor-rnd",
+    "title": "산업안전보건 연구개발사업 관리 등에 관한 규정",
+    "issuer": "고용노동부",
+    "ministry": "고용노동부",
+    "group": "부처·청 사업 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000275766",
+    "notes": "제1조와 관련 조항에서 대상 사업의 범위를 확인하고 공고·협약의 적용 문서와 대조합니다."
+  },
+  {
+    "key": "finance-policy",
+    "title": "재정경제부 정책연구 관리 규정",
+    "issuer": "재정경제부",
+    "ministry": "재정경제부",
+    "group": "부처 정책연구용역 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000272604",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000272604",
+    "notes": "정책연구용역의 적용 범위와 개별 계약의 집행·정산 조건을 확인합니다."
+  },
+  {
+    "key": "education-policy",
+    "title": "교육부 정책연구용역 관리규정",
+    "issuer": "교육부",
+    "ministry": "교육부",
+    "group": "부처 정책연구용역 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000237422",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000237422",
+    "notes": "정책연구용역의 적용 범위와 개별 계약의 집행·정산 조건을 확인합니다."
+  },
+  {
+    "key": "foreign-policy",
+    "title": "외교부 정책연구용역 관리규정",
+    "issuer": "외교부",
+    "ministry": "외교부",
+    "group": "부처 정책연구용역 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000250884",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000250884",
+    "notes": "정책연구용역의 적용 범위와 개별 계약의 집행·정산 조건을 확인합니다."
+  },
+  {
+    "key": "unification-policy",
+    "title": "통일부 정책연구용역 관리규정",
+    "issuer": "통일부",
+    "ministry": "통일부",
+    "group": "부처 정책연구용역 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000189926",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000189926",
+    "notes": "정책연구용역의 적용 범위와 개별 계약의 집행·정산 조건을 확인합니다."
+  },
+  {
+    "key": "justice-policy",
+    "title": "법무부 정책연구 관리 규정",
+    "issuer": "법무부",
+    "ministry": "법무부",
+    "group": "부처 정책연구용역 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000237304",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000237304",
+    "notes": "정책연구용역의 적용 범위와 개별 계약의 집행·정산 조건을 확인합니다."
+  },
+  {
+    "key": "veterans-policy",
+    "title": "국가보훈부 정책연구용역 관리규정",
+    "issuer": "국가보훈부",
+    "ministry": "국가보훈부",
+    "group": "부처 정책연구용역 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000247728",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000247728",
+    "notes": "정책연구용역의 적용 범위와 개별 계약의 집행·정산 조건을 확인합니다."
+  },
+  {
+    "key": "gender-policy",
+    "title": "성평등가족부 정책연구 관리규정",
+    "issuer": "성평등가족부",
+    "ministry": "성평등가족부",
+    "group": "부처 정책연구용역 기준",
+    "source_url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000265528",
+    "body_url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000265528",
+    "notes": "정책연구용역의 적용 범위와 개별 계약의 집행·정산 조건을 확인합니다."
+  }
+]

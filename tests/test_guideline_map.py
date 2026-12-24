@@ -22,7 +22,7 @@ class GuidelineDirectoryTests(unittest.TestCase):
         self.assertEqual(len(keys), len(set(keys)))
         self.assertEqual(set(keys), {'innovation-act'} | {source['key'] for source in sources})
         self.assertEqual(s, partition(self.snapshot['documents'], basis))
-        self.assertEqual(len(s['common']), 2)
+        self.assertEqual(set(s['common']), {'innovation-act', 'innovation-decree', 'innovation-rule', 'rnd-costs'})
         for document in self.snapshot['documents']:
             date.fromisoformat(document['effective_from'])
             date.fromisoformat(document['checked_on'])
@@ -50,6 +50,11 @@ class GuidelineDirectoryTests(unittest.TestCase):
 
     def test_references_resolve_and_directory_matches_snapshot(self):
         targets = {t['key'] for t in self.snapshot['reference_targets']}
+        self.assertEqual(len(targets), len(self.snapshot['reference_targets']))
+        for key in ('innovation-decree', 'innovation-rule'):
+            target = next(t for t in self.snapshot['reference_targets'] if t['key'] == key)
+            self.assertTrue(target['collected'])
+            self.assertIn(key, {d['key'] for d in self.snapshot['documents']})
         for document in self.snapshot['documents']:
             for citation in document['citations']:
                 self.assertIn(citation['target_key'], targets)

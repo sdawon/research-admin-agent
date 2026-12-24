@@ -7,7 +7,10 @@ from pathlib import Path
 import re
 from urllib.parse import parse_qs, urljoin, urlsplit
 
-from convert_law import LawParser, ROOT
+if __package__:
+    from .convert_law import LawParser, ROOT
+else:
+    from convert_law import LawParser, ROOT
 
 SOURCES = ROOT / 'data/guideline-sources.json'
 RAW = ROOT / 'private/guideline-collection'
@@ -66,7 +69,11 @@ class GuidelineParser(LawParser):
         super().handle_endtag(tag)
         if tag == 'a':
             if self.attachment_title is not None:
-                self.attachments.append({'title': ' '.join(''.join(self.attachment_title).split())})
+                title = ' '.join(''.join(self.attachment_title).split())
+                # Law pages have an icon-only toggle before the named annex
+                # link. The toggle is not a separate attachment.
+                if title:
+                    self.attachments.append({'title': title})
                 self.attachment_title = None
             self.download_url = None
 

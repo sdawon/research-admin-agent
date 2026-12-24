@@ -42,6 +42,54 @@
       "citations": []
     },
     {
+      "key": "innovation-decree",
+      "title": "국가연구개발혁신법 시행령",
+      "issuer": "국가",
+      "group": "공통 법령·기준",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911",
+      "effective_from": "2026-09-11",
+      "checked_on": "2026-12-25",
+      "id": "innovation-decree-2026-09-11",
+      "version": "대통령령 제36525호",
+      "source_sha256": "f7db93bbaf2cda6223d17121bf820e92914bea60d339480e2ae4e9f9c8690f37",
+      "citations": [
+        {
+          "target_key": "innovation-act",
+          "locations": [
+            "제1조",
+            "제2조"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "innovation-rule",
+      "title": "국가연구개발혁신법 시행규칙",
+      "issuer": "과학기술정보통신부",
+      "group": "공통 법령·기준",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820",
+      "effective_from": "2026-08-20",
+      "checked_on": "2026-12-25",
+      "id": "innovation-rule-2026-08-20",
+      "version": "과학기술정보통신부령 제173호",
+      "source_sha256": "aa6d1ffee231cf9dd9101baca874a381e8a13136b837eb3edac86cc165df083f",
+      "citations": [
+        {
+          "target_key": "innovation-act",
+          "locations": [
+            "제1조",
+            "제3조"
+          ]
+        },
+        {
+          "target_key": "innovation-decree",
+          "locations": [
+            "제2조"
+          ]
+        }
+      ]
+    },
+    {
       "key": "rnd-costs",
       "title": "국가연구개발사업 연구개발비 사용 기준",
       "issuer": "과학기술정보통신부",
@@ -808,6 +856,32 @@
       "collected": true
     },
     {
+      "key": "innovation-decree",
+      "title": "국가연구개발혁신법 시행령",
+      "issuer": "국가",
+      "group": "공통 법령·기준",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911",
+      "effective_from": "2026-09-11",
+      "checked_on": "2026-12-25",
+      "id": "innovation-decree-2026-09-11",
+      "version": "대통령령 제36525호",
+      "source_sha256": "f7db93bbaf2cda6223d17121bf820e92914bea60d339480e2ae4e9f9c8690f37",
+      "collected": true
+    },
+    {
+      "key": "innovation-rule",
+      "title": "국가연구개발혁신법 시행규칙",
+      "issuer": "과학기술정보통신부",
+      "group": "공통 법령·기준",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820",
+      "effective_from": "2026-08-20",
+      "checked_on": "2026-12-25",
+      "id": "innovation-rule-2026-08-20",
+      "version": "과학기술정보통신부령 제173호",
+      "source_sha256": "aa6d1ffee231cf9dd9101baca874a381e8a13136b837eb3edac86cc165df083f",
+      "collected": true
+    },
+    {
       "key": "rnd-costs",
       "title": "국가연구개발사업 연구개발비 사용 기준",
       "issuer": "과학기술정보통신부",
@@ -1166,25 +1240,13 @@
       "version": "성평등가족부예규 제1호",
       "source_sha256": "532937fd9990a7476e63dd0a3020510e9f0205c7928793cea8ec59832d2eaaad",
       "collected": true
-    },
-    {
-      "key": "innovation-decree",
-      "title": "국가연구개발혁신법 시행령",
-      "group": "공통 법령·기준",
-      "collected": false,
-      "source_url": "https://www.law.go.kr/법령/국가연구개발혁신법시행령"
-    },
-    {
-      "key": "innovation-rule",
-      "title": "국가연구개발혁신법 시행규칙",
-      "group": "공통 법령·기준",
-      "collected": false,
-      "source_url": "https://www.law.go.kr/법령/국가연구개발혁신법시행규칙"
     }
   ],
   "sections": {
     "common": [
       "innovation-act",
+      "innovation-decree",
+      "innovation-rule",
       "rnd-costs"
     ],
     "ministries": [

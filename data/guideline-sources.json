@@ -1,5 +1,23 @@
 [
   {
+    "key": "innovation-decree",
+    "title": "국가연구개발혁신법 시행령",
+    "issuer": "국가",
+    "group": "공통 법령·기준",
+    "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911",
+    "body_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288335&efYd=20260911&ancYnChk=0&chrClsCd=010202",
+    "notes": "현행 페이지에서 확인한 2026-09-11 시행 판본. 해당 과제의 적용 범위·판본과 부칙은 별도 확인합니다."
+  },
+  {
+    "key": "innovation-rule",
+    "title": "국가연구개발혁신법 시행규칙",
+    "issuer": "과학기술정보통신부",
+    "group": "공통 법령·기준",
+    "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820",
+    "body_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=289003&efYd=20260820&ancYnChk=0&chrClsCd=010202",
+    "notes": "현행 페이지에서 확인한 2026-08-20 시행 판본. 본문·부칙·별지서식과 실제 적용 판본을 확인합니다."
+  },
+  {
     "key": "rnd-costs",
     "title": "국가연구개발사업 연구개발비 사용 기준",
     "issuer": "과학기술정보통신부",

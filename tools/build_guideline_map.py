@@ -85,10 +85,12 @@ def build_snapshot(records, ministries):
         for field in ('effective_from', 'checked_on'):
             date.fromisoformat(doc[field])
     targets = [{**doc, 'collected': True} for doc in documents]
+    collected_keys = {doc['key'] for doc in documents}
     for key, title in [('innovation-decree', '국가연구개발혁신법 시행령'),
                        ('innovation-rule', '국가연구개발혁신법 시행규칙')]:
-        targets.append({'key': key, 'title': title, 'group': GROUP_COMMON, 'collected': False,
-                        'source_url': 'https://www.law.go.kr/법령/' + title.replace(' ', '')})
+        if key not in collected_keys:
+            targets.append({'key': key, 'title': title, 'group': GROUP_COMMON, 'collected': False,
+                            'source_url': 'https://www.law.go.kr/법령/' + title.replace(' ', '')})
     for record, doc in zip(records, documents):
         doc['citations'] = find_references(record, targets)
     return {'schema_version': 1, 'basis': deepcopy(ministries),

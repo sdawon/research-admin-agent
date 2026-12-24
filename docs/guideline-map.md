@@ -26,13 +26,26 @@
   - 시행일: **2026-10-02** · 기준일(원문 확인): **2026-12-23**
   - 인용: 등록 문서명 기준 본문 인용 미검출. 다른 법령·약칭 인용 여부는 원문 확인.
 
+- **국가연구개발혁신법 시행령**
+  - 유형: 공통 법령·기준 · 발행기관: 국가
+  - 출처: [국가 공식 원문](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911)
+  - 시행일: **2026-09-11** · 기준일(원문 확인): **2026-12-25**
+  - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911)
+
+- **국가연구개발혁신법 시행규칙**
+  - 유형: 공통 법령·기준 · 발행기관: 과학기술정보통신부
+  - 출처: [과학기술정보통신부 공식 원문](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820)
+  - 시행일: **2026-08-20** · 기준일(원문 확인): **2026-12-25**
+  - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제3조](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제2조](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820)
+
 - **국가연구개발사업 연구개발비 사용 기준**
   - 유형: 공통 법령·기준 · 발행기관: 과학기술정보통신부
   - 출처: [과학기술정보통신부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740)
   - 시행일: **2026-05-06** · 기준일(원문 확인): **2026-12-25**
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740)
-  - 공통 기준 인용: [국가연구개발혁신법 시행규칙 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행규칙) · [인용 위치: 제3조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740)
+  - 공통 기준 인용: [국가연구개발혁신법 시행규칙](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820) · [인용 위치: 제3조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740)
 
 ## 2. 부처별 사업 기준
 
@@ -57,16 +70,16 @@
   - 출처: [과학기술정보통신부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280)
   - 시행일: **2026-09-18** · 기준일(원문 확인): **2026-12-25**
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280)
-  - 공통 기준 인용: [국가연구개발혁신법 시행규칙 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행규칙) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제2조, 제18조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280)
+  - 공통 기준 인용: [국가연구개발혁신법 시행규칙](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제2조, 제18조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280)
   - 공통 기준 인용: [국가연구개발사업 연구개발비 사용 기준](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740) · [인용 위치: 제18조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285280)
 
 - **정보통신·방송 연구개발 관리규정**
   - 유형: 부처·청 사업 기준 · 발행기관: 과학기술정보통신부
   - 출처: [과학기술정보통신부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836)
   - 시행일: **2025-05-13** · 기준일(원문 확인): **2026-12-25**
-  - 공통 기준 인용: [국가연구개발혁신법 시행규칙 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행규칙) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836)
+  - 공통 기준 인용: [국가연구개발혁신법 시행규칙](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836)
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836)
   - 공통 기준 인용: [국가연구개발사업 연구개발비 사용 기준](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258836)
 
@@ -139,7 +152,7 @@
   - 시행일: **2021-11-23** · 기준일(원문 확인): **2026-12-25**
   - 다른 문서 인용: [국방과학기술혁신 촉진법](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283941&efYd=20260911) · [인용 위치: 제1조, 제2조, 제3조, 제5조, 제6조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000206396)
   - 공통 기준 인용: [국가연구개발사업 연구개발비 사용 기준](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000206396)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000206396)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000206396)
 
 </details>
 
@@ -151,9 +164,9 @@
   - 출처: [행정안전부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368)
   - 시행일: **2025-12-05** · 기준일(원문 확인): **2026-12-25**
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제2조, 제50조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제2조, 제50조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제2조, 제50조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368)
   - 공통 기준 인용: [국가연구개발사업 연구개발비 사용 기준](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740) · [인용 위치: 제29조, 제31조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368)
-  - 공통 기준 인용: [국가연구개발혁신법 시행규칙 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행규칙) · [인용 위치: 제50조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368)
+  - 공통 기준 인용: [국가연구개발혁신법 시행규칙](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820) · [인용 위치: 제50조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269368)
 
 </details>
 
@@ -175,7 +188,7 @@
   - 유형: 부처·청 사업 기준 · 발행기관: 문화체육관광부
   - 출처: [문화체육관광부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000246084)
   - 시행일: **2024-08-19** · 기준일(원문 확인): **2026-12-25**
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제1조, 제13조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000246084)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제1조, 제13조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000246084)
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제3조, 제6조, 제7조, 제12조, 제17조, 제18조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000246084)
 
 </details>
@@ -212,7 +225,7 @@
   - 출처: [보건복지부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000233560)
   - 시행일: **2023-12-26** · 기준일(원문 확인): **2026-12-25**
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제2조, 제5조, 제12조, 제13조, 제14조, 제15조, 제17조, 제18조, 제22조, 제23조, 제24조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000233560)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제13조, 제16조, 제17조, 제22조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000233560)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제13조, 제16조, 제17조, 제22조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000233560)
 
 </details>
 
@@ -235,8 +248,8 @@
   - 유형: 부처·청 사업 기준 · 발행기관: 고용노동부
   - 출처: [고용노동부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766)
   - 시행일: **2026-03-11** · 기준일(원문 확인): **2026-12-25**
-  - 공통 기준 인용: [국가연구개발혁신법 시행규칙 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행규칙) · [인용 위치: 제1조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제1조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766)
+  - 공통 기준 인용: [국가연구개발혁신법 시행규칙](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820) · [인용 위치: 제1조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제1조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766)
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제3조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766)
   - 공통 기준 인용: [국가연구개발사업 연구개발비 사용 기준](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740) · [인용 위치: 제18조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275766)
 
@@ -261,8 +274,8 @@
   - 출처: [국토교통부 공식 원문](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288)
   - 시행일: **2026-07-08** · 기준일(원문 확인): **2026-12-25**
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제1조, 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288)
-  - 공통 기준 인용: [국가연구개발혁신법 시행규칙 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행규칙) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288)
+  - 공통 기준 인용: [국가연구개발혁신법 시행규칙](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289003&efYd=20260820) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제2조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288)
   - 공통 기준 인용: [국가연구개발사업 연구개발비 사용 기준](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740) · [인용 위치: 제29조의2](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000282288)
 
 </details>
@@ -316,7 +329,7 @@
   - 다른 문서 인용: [서울대학교 연구비 관리 지침](https://www.law.go.kr/LSW/schlPubRulInfoP.do?schlPubRulSeq=2200000143779) · [인용 위치: 제1조](https://rimse.snu.ac.kr/community/data?bbsidx=7029&md=v)
   - 공통 기준 인용: [국가연구개발혁신법](https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290757&efYd=20261002&ancYnChk=0&chrClsCd=010202) · [인용 위치: 제2조](https://rimse.snu.ac.kr/community/data?bbsidx=7029&md=v)
   - 공통 기준 인용: [국가연구개발사업 연구개발비 사용 기준](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278740) · [인용 위치: 제5조, 제6조, 제10조, 제13조](https://rimse.snu.ac.kr/community/data?bbsidx=7029&md=v)
-  - 공통 기준 인용: [국가연구개발혁신법 시행령 · 본문 미수집](https://www.law.go.kr/법령/국가연구개발혁신법시행령) · [인용 위치: 제12조](https://rimse.snu.ac.kr/community/data?bbsidx=7029&md=v)
+  - 공통 기준 인용: [국가연구개발혁신법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288335&efYd=20260911) · [인용 위치: 제12조](https://rimse.snu.ac.kr/community/data?bbsidx=7029&md=v)
 
 ## 4. 과제별로 추가할 자료
 

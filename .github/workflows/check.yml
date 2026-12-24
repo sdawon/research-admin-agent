@@ -15,6 +15,7 @@ jobs:
           node-version: '22'
       - run: python -m unittest discover -s tests -v
       - run: python tools/build_guideline_map.py --check
+      - run: python tools/prepare_clause_mapping.py --check
       - run: node --test tests/core.test.mjs
       - run: node --check web/app.mjs
       - run: python tools/serve.py --build-only

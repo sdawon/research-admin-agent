@@ -2,3 +2,4 @@
 *.txt text eol=lf
 *.json text eol=lf
 *.py text eol=lf
+data/raw/law-body.html -text

@@ -1,5 +1,7 @@
 # 공식 지침 자료실
 
+[공식 지침 구조도](guideline-map.md)에서 수집 문서의 전체 분류와 원문에서 확인한 참조·준용 관계를 살펴볼 수 있습니다.
+
 회의비 검증에 필요한 공식 원문을 판본별로 보관한다. [공식 출처 목록](../data/guideline-sources.json)에는 문서의 발행기관, 소관 부처, 원문 주소가 있다. [행정각부 목록](../data/ministries.json)은 2026년 10월 2일 시행 정부조직법 제29조제1항의 19개 부를 수록한다. 청·처·위원회는 발행기관이나 사업 주체로 연결한다. 방위사업청은 발행기관, 국방부는 소관 부처로 기록한다. [정부조직법 제29조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029203615) · [행정안전부 정부 기구도](https://org.go.kr/oam/gvrnOrgChartView.ifrm?flag=gov)
 
 ## 문서 분류와 수집 범위
